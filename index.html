@@ -1,23 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#100d22">
-  <title>Legacy of the Arcane</title>
-  <link rel="stylesheet" href="./css/style.css">
-</head>
-<body>
-  <main class="shell">
-    <header class="topbar"><div><p class="eyebrow">A PIXEL FANTASY DUEL</p><h1>LEGACY <span>OF THE ARCANE</span></h1></div><div class="build">DEMO 0.1 · LOCAL DUEL</div></header>
-    <section class="hud">
-      <div class="fighter"><strong>KAEL</strong><div class="meter"><i id="p1-health"></i></div><small>THE RUNEBLADE</small></div>
-      <div class="round">ROUND <b id="round">01</b><small id="status">FIGHT!</small></div>
-      <div class="fighter right"><strong>LYRA</strong><div class="meter"><i id="p2-health"></i></div><small>THE STARWEAVER</small></div>
-    </section>
-    <div class="stage-wrap"><canvas id="game" width="960" height="540" aria-label="Pixel art fighting game"></canvas><div id="overlay" class="overlay"><div class="panel"><p class="eyebrow">THE ANCIENT DUEL BEGINS</p><h2>CHOOSE YOUR FATE</h2><p>Player 1: WASD + F / G<br>Player 2: Arrow keys + K / L</p><button id="start">START BATTLE</button></div></div></div>
-    <footer><span>MOVE: WASD / ARROWS</span><span>ATTACK: F / K</span><span>ARCANE: G / L</span><span>FIRST TO 3 WINS</span></footer>
-  </main>
-  <script type="module" src="./src/main.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d22"><title>Legacy of the Arcane</title><link rel="stylesheet" href="./css/style.css"></head>
+<body><main class="shell"><header class="topbar"><div><p class="eyebrow">A PIXEL FANTASY DUEL</p><h1>LEGACY <span>OF THE ARCANE</span></h1></div><div class="build">DEMO 0.1 · LOCAL DUEL</div></header>
+<section class="hud"><div class="fighter"><strong>KAEL</strong><div class="meter"><i id="p1-health"></i></div><small>THE RUNEBLADE</small></div><div class="round">ROUND <b id="round">01</b><small id="status">READY</small></div><div class="fighter right"><strong>LYRA</strong><div class="meter"><i id="p2-health"></i></div><small>THE STARWEAVER</small></div></section>
+<div class="stage-wrap"><canvas id="game" width="960" height="540" aria-label="Pixel art fighting game"></canvas><div id="overlay" class="overlay"><div class="panel"><p class="eyebrow">THE ANCIENT DUEL BEGINS</p><h2>CHOOSE YOUR FATE</h2><p>Player 1: WASD + F / G<br>Player 2: Arrow keys + K / L</p><button id="start">START BATTLE</button></div></div></div>
+<footer><span>MOVE: WASD / ARROWS</span><span>ATTACK: F / K</span><span>ARCANE: G / L</span><span>FIRST TO FALL LOSES</span></footer></main>
+<div class="assets" aria-hidden="true"><img id="kael" src="./assets/sprites/kael.svg"><img id="lyra" src="./assets/sprites/lyra.svg"><img id="arena" src="./assets/backgrounds/sanctum.svg"></div><script type="module" src="./src/main.js"></script></body></html>
