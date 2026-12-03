@@ -1,1 +1,1 @@
-# legacy-of-the-arcane
+# Legacy of the Arcane
